@@ -1,5 +1,4 @@
-# System Architecture - Activity Tracker
-This wiki page documents the current architecture of the Activity Tracker application as implemented.
+This page documents the current architecture of the Activity Tracker application as implemented.
 
 ## Database Structure
 The application uses Firebase Firestore with the following collections:
