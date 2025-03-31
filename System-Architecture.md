@@ -9,22 +9,22 @@ The application uses Firebase Firestore with the following collections:
   * Stores all user tasks
   * Document ID: auto-generated
   * Key fields:
-       * userId: Links to Firebase Auth user
-       * title: Task title
-       * description: Optional detailed description
-       * isCompleted: Boolean completion status
-       * isRecurring: Boolean flag for recurring tasks
-       * totalTimeSpent: Time spent on task (in seconds)
-       * createdAt: Timestamp of creation
+       * ``userId``: Links to Firebase Auth user
+       * ``title``: Task title
+       * ``description``: Optional detailed description
+       * ``isCompleted``: Boolean completion status
+       * ``isRecurring``: Boolean flag for recurring tasks
+       * ``totalTimeSpent``: Time spent on task (in seconds)
+       * ``createdAt``: Timestamp of creation
        * updatedAt: Timestamp of last update'
 
 * activeTasks
   * Tracks which task a user is currently focusing on
   * Document ID: User's UID
   * Key fields:
-       * userId: Same as document ID
-       * taskId: Reference to active task (or null)
-       * updatedAt: Timestamp of last update
+       * ``userId``: Same as document ID
+       * ``taskId``: Reference to active task (or null)
+       * ``updatedAt``: Timestamp of last update
 
 ## Authentication System
 The application uses Firebase Authentication:
@@ -37,12 +37,12 @@ The backend is built with Firebase Cloud Functions using Express:
 
 ### Endpoints
 * Task Management
-  * GET /tasks - Retrieve user's tasks and active task ID
-  * POST /tasks - Create a new task
-  * PATCH /tasks/:id - Update a task
-  * DELETE /tasks/:id - Delete a task
+  * ``GET /tasks`` - Retrieve user's tasks and active task ID
+  * ``POST /tasks`` - Create a new task
+  * ``PATCH /tasks/:id`` - Update a task
+  * ``DELETE /tasks/:id`` - Delete a task
 * Active Task
-  * POST /activeTask - Set or clear the active task
+  * ``POST /activeTask`` - Set or clear the active task
 
 ### Authentication Middleware
 All API endpoints are protected by middleware that:
@@ -52,14 +52,14 @@ All API endpoints are protected by middleware that:
 
 ## Frontend Structure
 ### Component Hierarchy
-> * AuthContextProvider: Manages authentication state
-> * RootComponent: Main layout with navigation
->   * WelcomePage: Landing page for users
->   * LoginPage: Authentication entry point
->   * FocusPage: Main productivity screen
->     * PomodoroTimer: Timer component
->     * TaskBoard: Task management interface
->       * TaskItem: Individual task diplay  
+> * ``AuthContextProvider``: Manages authentication state
+> * ``RootComponent``: Main layout with navigation
+>   * ``WelcomePage``: Landing page for users
+>   * ``LoginPage``: Authentication entry point
+>   * ``FocusPage``: Main productivity screen
+>     * ``PomodoroTimer``: Timer component
+>     * ``TaskBoard``: Task management interface
+>       * ``TaskItem``: Individual task diplay  
 
 ### State Management
 * Authentication state is managed via Context API
@@ -74,8 +74,8 @@ Uses TanStack Router with:
 
 ## Services
 ### Frontend Services
-* authService: Handles Firebase authentication
-* taskService: Communicates with task-related endpoints
+* ``authService``: Handles Firebase authentication
+* ``taskService``: Communicates with task-related endpoints
 
 ### Dev/Build Pipeline
 * TypeScript for type safety
