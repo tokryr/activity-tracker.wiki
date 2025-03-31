@@ -1,4 +1,3 @@
-# Features Documentation
 This page documents the key features of the Activity Tracker application.
 
 ## Task Management
