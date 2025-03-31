@@ -5,8 +5,7 @@ Welcome to the Activity Tracker wiki. This documentation outlines the architectu
 ## Contents
 
 - [System Architecture](System-Architecture)
-- [Statistics System Design](Statistics-System-Design)
-- [Incremental Development Plan](Incremental-Development-Plan)
+- [Future Development Plan](Future-Development-Plan)
 - [Features Documentation](Features-Documentation)
 - [Technical Decisions](Technical-Decisions)
 - [Development Notes](Development-Notes)
