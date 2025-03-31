@@ -1,4 +1,3 @@
-# Future Development Plan - Activity Tracker
 This page outlines the planned enhancements and development roadmap for the Activity Tracker application.
 
 ## Statistics System Design
