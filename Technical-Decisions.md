@@ -1,4 +1,3 @@
-# Technical Decisions
 This page documents key technical decisions made during the development of Activity Tracker.
 
 ## Firebase vs. Custom Backend
